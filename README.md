@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I’m [**Cauê Souza**](https://eucaue.site), a fullstack dev from Brazil.
+I’m [**Cauê Souza**](https://eucaue.online), a fullstack dev from Brazil.
 
 I like building fast, simple interfaces that are actually fun to use. To me, coding’s all about solving real problems with clean, practical solutions.
 
